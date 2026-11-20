@@ -1,6 +1,6 @@
 # Thuật ngữ tài chính trong thư cổ đông Berkshire Hathaway
 
-Các bản dịch trong thư mục này giữ nguyên thuật ngữ tài chính bằng tiếng Anh. File này giải thích ý nghĩa của từng thuật ngữ, kèm cách Buffett dùng chúng trong thư.
+Các bản dịch trong thư mục này dùng thuật ngữ tiếng Việt; lần đầu một thuật ngữ xuất hiện trong mỗi thư sẽ có tiếng Anh gốc trong ngoặc. Chỉ một số thuật ngữ rất quen thuộc được giữ nguyên tiếng Anh (EPS, ROE, P/E, EBITDA, GAAP, CAGR...). File này giải thích ý nghĩa của từng thuật ngữ, kèm cách Buffett dùng chúng trong thư.
 
 ## Mục lục
 
