@@ -13,7 +13,7 @@
 
 Giả sử chúng ta có một local network như hình vẽ sau, đây là một local network đơn giản và phổ biến trong một hộ gia đình hoặc doanh nghiệp vừa và nhỏ.
 
-![Local network topology](Screenshot%20from%202025-01-09%2014-14-01.png)
+![Local network topology](arp-local-network.svg)
 
 > **Câu hỏi:** Làm thế nào để có thể truyền một packet từ LaptopA sang LaptopB?
 

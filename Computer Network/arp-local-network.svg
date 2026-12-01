@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" width="680" height="400" font-family="Helvetica, Arial, sans-serif">
+  <rect width="680" height="400" fill="#ffffff"/>
+
+  <!-- links -->
+  <g stroke="#555" stroke-width="2" fill="none">
+    <line x1="340" y1="90" x2="340" y2="170"/>
+    <polyline points="290,190 150,190 150,120"/>
+    <polyline points="390,190 530,190 530,120"/>
+    <polyline points="300,210 300,250 120,250 120,290"/>
+    <polyline points="380,210 380,250 560,250 560,290"/>
+  </g>
+
+  <!-- router -->
+  <g>
+    <rect x="280" y="40" width="120" height="50" rx="8" fill="#e8f0fe" stroke="#1a73e8" stroke-width="2"/>
+    <line x1="300" y1="40" x2="295" y2="18" stroke="#1a73e8" stroke-width="2"/>
+    <line x1="380" y1="40" x2="385" y2="18" stroke="#1a73e8" stroke-width="2"/>
+    <text x="340" y="71" text-anchor="middle" font-size="16" font-weight="bold" fill="#1a3d7c">Router</text>
+  </g>
+
+  <!-- switch -->
+  <g>
+    <rect x="270" y="170" width="140" height="40" rx="6" fill="#fef7e0" stroke="#e8a400" stroke-width="2"/>
+    <text x="340" y="196" text-anchor="middle" font-size="16" font-weight="bold" fill="#7a5600">Switch</text>
+  </g>
+
+  <!-- IoT -->
+  <g>
+    <rect x="85" y="70" width="130" height="50" rx="8" fill="#e6f4ea" stroke="#1e8e3e" stroke-width="2"/>
+    <text x="150" y="100" text-anchor="middle" font-size="15" font-weight="bold" fill="#0d5223">IoT devices</text>
+  </g>
+
+  <!-- printer -->
+  <g>
+    <rect x="465" y="70" width="130" height="50" rx="8" fill="#e6f4ea" stroke="#1e8e3e" stroke-width="2"/>
+    <text x="530" y="100" text-anchor="middle" font-size="15" font-weight="bold" fill="#0d5223">Printer</text>
+  </g>
+
+  <!-- LaptopA -->
+  <g>
+    <rect x="45" y="290" width="150" height="60" rx="8" fill="#fce8e6" stroke="#d93025" stroke-width="2"/>
+    <text x="120" y="316" text-anchor="middle" font-size="16" font-weight="bold" fill="#8a1c14">LaptopA</text>
+    <text x="120" y="338" text-anchor="middle" font-size="13" fill="#8a1c14">192.168.1.10</text>
+  </g>
+
+  <!-- LaptopB -->
+  <g>
+    <rect x="485" y="290" width="150" height="60" rx="8" fill="#fce8e6" stroke="#d93025" stroke-width="2"/>
+    <text x="560" y="316" text-anchor="middle" font-size="16" font-weight="bold" fill="#8a1c14">LaptopB</text>
+    <text x="560" y="338" text-anchor="middle" font-size="13" fill="#8a1c14">192.168.1.14</text>
+  </g>
+</svg>
