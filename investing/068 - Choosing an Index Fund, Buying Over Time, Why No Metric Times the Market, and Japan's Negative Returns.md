@@ -30,7 +30,7 @@ So I would pick a broad index, but I wouldn't toss a chunk in at any one time. I
 
 As to the criteria as to when you should or shouldn't, I don't think there are any great criteria on that. I don't think price-earnings ratio determines things. I don't think price-book ratios, price-sales ratios [...] I don't think any [...] There's no single metric I can give you, or that anyone else can give you in my view, that will tell you this is a great time to buy stocks or not to buy stocks or anything of the sort. It just isn't that easy. That's why you go to an index fund, and that's why you buy over a period of time.
 
-It isn't that easy. You can't get it by reading a magazine. You can't get it by watching television. You'd love to have something that said, "If P/Es are 12 or below," or some number, "you buy, and if they're 25 or above, [unclear: "yourself"; context suggests "you sell"]." It doesn't work that way. It's a more complex business than that. It couldn't be that easy, when you think about it.
+It isn't that easy. You can't get it by reading a magazine. You can't get it by watching television. You'd love to have something that said, "If P/Es are 12 or below," or some number, "you buy, and if they're 25 or above, you sell". It doesn't work that way. It's a more complex business than that. It couldn't be that easy, when you think about it.
 
 So if you are buying an index fund, you are protecting yourself against the fact that you don't know the answers to those questions. [unclear: "but do you think"; context suggests "But I do think"] you can do well over time without knowing the answers to those questions, as long as you consciously recognize that fact.
 
