@@ -12,72 +12,134 @@ Recorded: mid-to-late 1990s, probably 1996–1997 Berkshire Hathaway annual meet
 
 ## Part 1: Options designed by the people who receive them ([00:00](https://www.youtube.com/watch?v=cfEFB_zeIsM&t=0))
 
+## Phần 1: Quyền chọn được thiết kế bởi chính những người nhận chúng
+
 *(The question is not included.)*
+
+*(Câu hỏi không có trong video.)*
 
 **Warren Buffett:** Well, we'll talk about comp then. Yeah. The comp[...] there [are] three or four aspects to that. And on the subject of options, I would say that most options are constructed poorly from the standpoint of the owner, but they're constructed very well from the standpoint of the person who receives them, which is not entirely unexplainable, because it's a very strange form of negotiation when the [...] the beneficiary is the one that also really does all the design and hires the experts to come in and tell them what is good for the company, when the expert knows that the guy who signs the check [will] be quite interested also in hearing what's good for him.
 
+**Warren Buffett:** Vậy thì chúng ta sẽ nói về lương thưởng. Vâng. Lương[...] chuyện đó có ba bốn khía cạnh. Về chủ đề quyền chọn cổ phiếu, tôi cho rằng phần lớn quyền chọn được thiết kế rất tệ xét từ góc độ của chủ sở hữu, nhưng lại được thiết kế rất tốt xét từ góc độ của người nhận chúng, điều này không phải là hoàn toàn không giải thích được, vì đây là một kiểu đàm phán rất kỳ lạ khi [...] người hưởng lợi cũng chính là người thực sự làm toàn bộ việc thiết kế và thuê các chuyên gia đến để nói cho họ biết điều gì tốt cho công ty, trong khi chuyên gia biết rằng người ký séc trả tiền [sẽ] cũng rất muốn nghe điều gì tốt cho bản thân anh ta.
+
 There's nothing wrong with options per se at all. Frankly, in terms of Berkshire, it would have been perfectly appropriate if a properly designed option had been given to me or to Charlie. I mean, we have responsibility for the whole enterprise. And we believe that any kind of [unclear: "perform"] incentive for performance should be related to the area in which you have responsibility. We feel that if you want [unclear: "to type us"; context suggests "a typist"] to type 100 words a minute, that you ought to pay for typing 100 words a minute, not what the earnings per share were last year. We feel if a salesman gets paid for how many of the product is sold, they should get paid for that, and not for [whether] some production quota is met.
 
+Bản thân quyền chọn thì chẳng có gì sai cả. Thành thật mà nói, với Berkshire, sẽ hoàn toàn phù hợp nếu một quyền chọn được thiết kế đúng cách được trao cho tôi hay cho Charlie. Ý tôi là, chúng tôi chịu trách nhiệm về toàn bộ doanh nghiệp. Và chúng tôi tin rằng bất kỳ hình thức [unclear: "perform"] khuyến khích theo hiệu quả nào cũng nên gắn với lĩnh vực mà bạn chịu trách nhiệm. Chúng tôi cho rằng nếu bạn muốn [unclear: "to type us"; theo ngữ cảnh là "a typist", tức một nhân viên đánh máy] đánh máy 100 từ mỗi phút, thì bạn nên trả tiền cho việc đánh máy 100 từ mỗi phút, chứ không phải cho EPS năm ngoái. Chúng tôi cho rằng nếu một nhân viên bán hàng được trả lương theo số sản phẩm bán được, thì họ nên được trả cho đúng điều đó, chứ không phải cho [việc] một chỉ tiêu sản xuất nào đó có đạt hay không.
+
 So we believe in tying incentive comp to performance for which you have responsibility, and there's certain areas of a business that don't lend themselves to that, staff performance and so on. But that would lead to the corollary that the people that are responsible for the entire results of the business, it's perfectly appropriate to compensate them by options that in some way reflect the performance of that entire business.
+
+Vì vậy, chúng tôi tin vào việc gắn lương thưởng khuyến khích với kết quả mà bạn chịu trách nhiệm, và có những mảng nhất định của doanh nghiệp không phù hợp với cách đó, như hiệu quả của bộ phận hành chính hỗ trợ chẳng hạn. Nhưng từ đó suy ra hệ quả là, với những người chịu trách nhiệm về toàn bộ kết quả của doanh nghiệp, thì hoàn toàn phù hợp khi trả thưởng cho họ bằng quyền chọn phản ánh theo cách nào đó kết quả của toàn bộ doanh nghiệp đó.
 
 ---
 
 ## Part 2: A royalty on the passage of time, and options at fair value ([02:01](https://www.youtube.com/watch?v=cfEFB_zeIsM&t=121))
 
+## Phần 2: Tiền bản quyền cho sự trôi qua của thời gian, và quyền chọn theo giá trị hợp lý
+
 **Warren Buffett:** Now, the trouble is that stock prices reflect other things than the performance of the business. For one thing, over a period of time, they reflect simply the reinvestment of earnings. You know, I have pointed out in the past that if you gave me an option on your savings account, to manage your savings account, and you reinvested all the interest, I would take away a significant payment at the end of 10 years simply because you left the interest in. With a company that pays no dividend like Berkshire, if you're going to leave all your capital in every year, for me to get a fixed-price option for 10 years would mean that I was getting a royalty on the money that you left with me, and I made the choice to have you leave it with me. So that does not strike me as equitable.
+
+**Warren Buffett:** Vấn đề là giá cổ phiếu phản ánh cả những thứ khác ngoài kết quả của doanh nghiệp. Trước hết, qua một khoảng thời gian, nó phản ánh đơn giản việc tái đầu tư lợi nhuận. Quý vị biết đấy, trước đây tôi đã chỉ ra rằng nếu quý vị trao cho tôi một quyền chọn trên tài khoản tiết kiệm của quý vị, để tôi quản lý tài khoản tiết kiệm đó, và quý vị tái đầu tư toàn bộ tiền lãi, thì sau 10 năm tôi sẽ mang về một khoản tiền đáng kể chỉ đơn giản vì quý vị đã để lại tiền lãi trong đó. Với một công ty không trả cổ tức như Berkshire, nếu năm nào quý vị cũng để lại toàn bộ vốn của mình, thì việc tôi nhận một quyền chọn giá cố định trong 10 năm có nghĩa là tôi đang nhận tiền bản quyền trên số tiền quý vị để lại cho tôi, mà chính tôi lại là người quyết định để quý vị để lại số tiền đó cho tôi. Vì vậy, với tôi điều đó không công bằng.
 
 So I think any option should have a [...] a step-up in price that reflects the fact that money is reinvested by the shareholders annually. If somebody wants to pay out 100% of the earnings every year, then I say that you can have a fixed-price option. If you give me the money every year and you do more with the money that's left with you [than] the original sum, that's fine. But if money is left with someone for 10 years, there's going to be some increase in value even if they spend every day golfing, and to give a piece of that away simply [...] to have a royalty on the passage of time for them is a mistake.
 
+Vì vậy, tôi nghĩ mọi quyền chọn nên có một [...] mức giá thực hiện tăng dần, phản ánh việc tiền được cổ đông tái đầu tư hằng năm. Nếu ai đó muốn chi trả 100% lợi nhuận mỗi năm, thì tôi nói bạn có thể có quyền chọn giá cố định. Nếu năm nào bạn cũng đưa tiền cho tôi, và bạn làm được nhiều hơn với số tiền còn lại trong tay bạn [so với] khoản ban đầu, thì không sao. Nhưng nếu tiền được để lại với ai đó trong 10 năm, thì giá trị sẽ tăng lên phần nào kể cả khi ngày nào người đó cũng đi chơi golf, và việc cho đi một phần trong đó chỉ đơn giản [...] để họ hưởng tiền bản quyền cho sự trôi qua của thời gian là một sai lầm.
+
 I think options ought to be granted basically at the fair value of the business at the time they're granted. Sometimes that's the market price, sometimes it isn't the market price. But certainly the management of a company would not give an option on their business to some third party at a market price they felt was way too low. So I find it a little disingenuous when management say that [...] when they get a takeover bid, they say that [their] companies [are] really worth twice that much, but they're perfectly willing to issue options to themselves at this price, which they say is totally inadequate when the owners get the option elsewhere.
+
+Tôi nghĩ về cơ bản quyền chọn nên được trao theo giá trị hợp lý của doanh nghiệp tại thời điểm trao. Đôi khi đó là giá thị trường, đôi khi không phải là giá thị trường. Nhưng chắc chắn ban lãnh đạo một công ty sẽ không trao quyền chọn trên doanh nghiệp của mình cho một bên thứ ba nào đó ở mức giá thị trường mà họ cho là quá thấp. Vì vậy, tôi thấy hơi thiếu thành thật khi ban lãnh đạo nói rằng [...] khi nhận được một đề nghị thâu tóm, họ nói rằng công ty [của họ] thực sự đáng giá gấp đôi như thế, nhưng họ lại hoàn toàn sẵn lòng phát hành quyền chọn cho chính mình ở mức giá này, mức giá mà họ gọi là hoàn toàn không thỏa đáng khi các chủ sở hữu nhận được lựa chọn đó từ nơi khác.
 
 But options properly structured for people with responsibility for the business, I think [...] can make sense. And I think that if something happened to me and Charlie, in terms of the manager of the business subsequently, if it was structured properly, I would not see anything wrong with an option arrangement.
 
+Nhưng quyền chọn được cấu trúc đúng cách cho những người chịu trách nhiệm về doanh nghiệp thì tôi nghĩ [...] có thể hợp lý. Và tôi nghĩ nếu có chuyện gì xảy ra với tôi và Charlie, thì với người quản lý doanh nghiệp sau đó, nếu được cấu trúc đúng cách, tôi sẽ không thấy có gì sai với một thỏa thuận quyền chọn.
+
 We carry this philosophy down to our subsidiaries, where they generally get incentive arrangements that relate to the operation of their business, but they don't have incentive arrangements that relate to Berkshire overall. Because if Chuck Huggins does a wonderful job at See's Candy, as he has done, and I fall on my face in terms of allocating capital, Berkshire stock will go no place despite what Chuck does. And to penalize him, or to tie his rewards to something over which he has no control, I think it's kind of silly. So we tie it instead to the operations of the candy business.
+
+Chúng tôi áp dụng triết lý này xuống các công ty con, nơi họ thường có các thỏa thuận khuyến khích gắn với hoạt động của chính doanh nghiệp họ, chứ không có thỏa thuận khuyến khích nào gắn với Berkshire nói chung. Bởi vì nếu Chuck Huggins làm việc tuyệt vời ở See's Candy, như anh ấy đã làm, còn tôi thì thất bại thảm hại trong việc phân bổ vốn, thì cổ phiếu Berkshire sẽ chẳng đi đến đâu bất kể Chuck làm được gì. Và việc phạt anh ấy, hay gắn phần thưởng của anh ấy với thứ mà anh ấy không kiểm soát được, tôi nghĩ là khá ngớ ngẩn. Vì vậy, thay vào đó chúng tôi gắn nó với hoạt động của mảng kinh doanh kẹo.
 
 ---
 
 ## Part 3: The real sin is a mediocre manager ([05:04](https://www.youtube.com/watch?v=cfEFB_zeIsM&t=304))
 
+## Phần 3: Tội lỗi thực sự là một nhà quản lý tầm thường
+
 **Warren Buffett:** In terms of overall level of compensation, the real sin is having a mediocre manager. I mean, that is what costs owners very significant amounts of money over time. And if a mediocre manager is paid a relatively small sum, it's still a great mistake. And if they're paid huge sums, it's a travesty. And that happens sometimes.
+
+**Warren Buffett:** Xét về mức lương thưởng tổng thể, tội lỗi thực sự là có một nhà quản lý tầm thường. Ý tôi là, đó mới là thứ khiến chủ sở hữu tốn những khoản tiền rất lớn theo thời gian. Nếu một nhà quản lý tầm thường được trả một khoản tương đối nhỏ, đó vẫn là một sai lầm lớn. Còn nếu họ được trả những khoản khổng lồ, thì đó là một trò hề. Và chuyện đó đôi khi vẫn xảy ra.
 
 It's almost impossible to pay the outstanding manager a sum that's disproportionate to the value of that outstanding manager when you get a large enterprise. Coca-Cola had a market value of $4 billion when Roberto Goizueta took over. It had stagnated during the previous decade under an earlier management, despite having the same product and those great Mean Joe Greene commercials. You saw that [...] Mean Joe Greene was in the '70s. The "Teach the World to Sing" commercial was in the '70s. All these great commercials, but the company didn't do much. If we'd bought the entire Coca-Cola company, I wish we had, in 1981 or '82, whenever he came in, for 4 billion, then we now had a business worth 150 billion. Roberto would have earned more money with us than he's earned under the present arrangement. I mean, having the right person in place is just enormously important.
 
+Với một doanh nghiệp lớn, gần như không thể trả cho một nhà quản lý xuất sắc một khoản tiền vượt quá giá trị mà nhà quản lý xuất sắc đó mang lại. Coca-Cola có giá trị thị trường 4 tỷ đô la khi Roberto Goizueta tiếp quản. Công ty đã trì trệ suốt thập kỷ trước đó dưới thời ban lãnh đạo cũ, dù vẫn có cùng sản phẩm đó và những quảng cáo Mean Joe Greene tuyệt vời. Quý vị đã thấy [...] Mean Joe Greene là vào thập niên 70. Quảng cáo "Teach the World to Sing" cũng vào thập niên 70. Toàn những quảng cáo tuyệt vời, nhưng công ty chẳng làm được gì nhiều. Nếu chúng tôi đã mua toàn bộ công ty Coca-Cola, ước gì chúng tôi đã làm thế, vào năm 1981 hay 1982, lúc ông ấy đến, với giá 4 tỷ đô la, thì giờ đây chúng tôi đã có một doanh nghiệp trị giá 150 tỷ đô la. Roberto lẽ ra đã kiếm được nhiều tiền với chúng tôi hơn so với những gì ông ấy kiếm được theo thỏa thuận hiện tại. Ý tôi là, có đúng người đúng chỗ là điều cực kỳ quan trọng.
+
 How much they should take is another question. That's more a philosophical question. Tom Murphy, best manager, you know, in the world. He just didn't feel like taking a lot of money out of it, you know, and I tip my hat to him, but I don't think that necessarily makes it wrong for somebody else to take more money for doing the job. But I think it ought to be related to doing the job.
 
+Họ nên nhận bao nhiêu là một câu hỏi khác. Đó thiên về một câu hỏi triết lý hơn. Tom Murphy, quý vị biết đấy, nhà quản lý giỏi nhất thế giới. Ông ấy đơn giản là không muốn rút nhiều tiền từ đó, quý vị biết đấy, và tôi ngả mũ trước ông ấy, nhưng tôi không nghĩ điều đó nhất thiết khiến việc người khác nhận nhiều tiền hơn cho công việc của mình trở thành sai. Nhưng tôi nghĩ nó phải gắn với việc thực sự hoàn thành công việc.
+
 When I ran a partnership in the 1960s, I took a quarter of the profit over 6% a year, and I didn't get paid any salary. But I could make a lot of money doing that, and that thought occurred to me as I ran the place from day to day, and I think it probably helped a lot. So I don't think it's a terrible thing to have somebody get paid for making money for the shareholders, but they ought to get paid for really making it, not simply because the shareholders reinvest money with them. They ought to make it based on the fair value of what they had when they took over, and they ought to make it really for just excellent performance. Charlie?
+
+Khi tôi điều hành quỹ hợp danh vào thập niên 1960, tôi nhận một phần tư lợi nhuận vượt trên mức 6% mỗi năm, và tôi không nhận đồng lương nào. Nhưng tôi có thể kiếm được rất nhiều tiền theo cách đó, và ý nghĩ đó vẫn hiện lên khi tôi điều hành công việc hằng ngày, và tôi nghĩ có lẽ nó đã giúp ích rất nhiều. Vì vậy, tôi không nghĩ việc ai đó được trả tiền vì kiếm tiền cho cổ đông là điều tồi tệ, nhưng họ phải được trả vì thực sự kiếm ra tiền, chứ không đơn giản vì cổ đông tái đầu tư tiền với họ. Họ phải kiếm được nó dựa trên giá trị hợp lý của những gì họ có khi tiếp quản, và họ phải kiếm được nó thực sự chỉ nhờ kết quả xuất sắc. Charlie?
 
 ---
 
 ## Part 4: Weak, corrupt, and contemptible accounting, and the envy effect ([07:06](https://www.youtube.com/watch?v=cfEFB_zeIsM&t=426))
 
+## Phần 4: Kế toán yếu kém, thối nát và đáng khinh, và hiệu ứng đố kỵ
+
 **Charlie Munger:** Well, we have remarked in previous Berkshire Hathaway meetings that we regard present mandated corporate accounting with respect to stock options as weak, corrupt, and contemptible. And it is. Otherwise, we're undecided.
+
+**Charlie Munger:** À, trong các cuộc họp Berkshire Hathaway trước đây, chúng tôi đã nhận xét rằng chúng tôi coi các quy định kế toán doanh nghiệp bắt buộc hiện hành đối với quyền chọn cổ phiếu là yếu kém, thối nát và đáng khinh. Và đúng là như vậy. Ngoài ra thì chúng tôi chưa có ý kiến gì.
 
 If something is so wonderful as a standard technique of compensation, why does it have to be masked under weak, corrupt, and contemptible accounting? I think it is no credit to our civilization that we've drifted into this particular modality. And you can get, if you overuse stock options, where the whole thing is sort of a chain letter. I mean, in Silicon Valley, there's one company that practically paid everybody in options. And as long as the chain letter galloped, it worked as far as the income account, because nothing went through expense. And then, once everybody is issuing stock options, everybody else feels that he has to do it, and the practice spreads.
 
+Nếu một thứ tuyệt vời đến thế với tư cách là một kỹ thuật trả lương tiêu chuẩn, thì tại sao nó lại phải được che đậy dưới thứ kế toán yếu kém, thối nát và đáng khinh? Tôi nghĩ việc chúng ta trôi dạt vào cách thức cụ thể này chẳng vẻ vang gì cho nền văn minh của chúng ta. Và nếu lạm dụng quyền chọn cổ phiếu, bạn có thể rơi vào tình trạng cả hệ thống trở thành một kiểu thư dây chuyền. Ý tôi là, ở Silicon Valley có một công ty gần như trả lương cho tất cả mọi người bằng quyền chọn. Và chừng nào thư dây chuyền còn chạy phăng phăng, thì nó vẫn ổn trên báo cáo kết quả kinh doanh, vì chẳng có gì được ghi vào chi phí. Rồi khi ai ai cũng phát hành quyền chọn cổ phiếu, thì những người khác đều cảm thấy mình phải làm theo, và thông lệ đó lan rộng.
+
 So I am not totally wild about the extreme prevalence of the stock option modality in American corporate life. Personally, I would vastly prefer different modalities, which would probably involve stock instead of stock options. I'm all for sharing with the kind of people who are doing the important work pretty well down in the organization, at a place like Costco or Coca-Cola or any other such company, but I don't much like the present scheme that civilization has drifted into.
+
+Vì vậy, tôi không hoàn toàn mê mẩn sự phổ biến quá mức của hình thức quyền chọn cổ phiếu trong đời sống doanh nghiệp Mỹ. Cá nhân tôi thì thích những hình thức khác hơn rất nhiều, có lẽ là dùng cổ phiếu thay vì quyền chọn cổ phiếu. Tôi hoàn toàn ủng hộ việc chia sẻ với những người đang làm công việc quan trọng ở các cấp khá thấp trong tổ chức, ở những nơi như Costco hay Coca-Cola hay bất kỳ công ty nào như thế, nhưng tôi không mấy thích cái cơ chế hiện tại mà nền văn minh đã trôi dạt vào.
 
 With respect to the subject of "do we have some wretched excesses in American corporate compensation?", my answer would be yes. I don't think the excess is necessarily the guy who got the most money. In many cases, I agree with Warren, the money has been deserved. But such is the envy effect that the practice spreads to everybody else. And then the taxi driver and everybody starts thinking the system is irrational, unfair, crazy.
 
+Về câu hỏi "liệu lương thưởng ở các doanh nghiệp Mỹ có những sự thái quá tệ hại không?", câu trả lời của tôi là có. Tôi không nghĩ sự thái quá nhất thiết nằm ở người nhận nhiều tiền nhất. Trong nhiều trường hợp, tôi đồng ý với Warren, số tiền đó là xứng đáng. Nhưng hiệu ứng đố kỵ mạnh đến mức thông lệ đó lan sang tất cả những người khác. Và rồi anh tài xế taxi và tất cả mọi người bắt đầu nghĩ rằng hệ thống này phi lý, bất công, điên rồ.
+
 And I think that's what causes some people, as they rise in American corporations, at a certain point of power gaining and wealth gaining, they start exercising extreme restraint as a sort of moral duty. And that's what Warren was saying about Tom Murphy. And I would argue that the Tom Murphy attitude is the right attitude. And it goes way, way back in the history of civilization. The word liturgy comes from a Greek word [unclear: "of the which is just the same"]. I mean, if you were an important citizen of Athens, it was a lot like being an important person in [...] in Jewish culture. I mean, you had duties to give back and to act as a certain example, and the civilization had social pressures that enforced those duties. And I would argue that the Berkshire Hathaway compensation system, considering what the people at the top already have [...] it would be better if we saw a little more of it. I think Warren and I do all right.
+
+Và tôi nghĩ đó là điều khiến một số người, khi họ thăng tiến trong các tập đoàn Mỹ, đến một mức độ nhất định về quyền lực và của cải, họ bắt đầu thực hành sự tự kiềm chế cao độ như một kiểu nghĩa vụ đạo đức. Đó chính là điều Warren nói về Tom Murphy. Và tôi cho rằng thái độ của Tom Murphy là thái độ đúng đắn. Nó có nguồn gốc rất, rất xa trong lịch sử văn minh. Từ "liturgy" (nghi lễ) bắt nguồn từ một từ Hy Lạp [unclear: "of the which is just the same"]. Ý tôi là, nếu bạn là một công dân quan trọng của Athens, thì điều đó rất giống với việc là một người quan trọng trong [...] trong văn hóa Do Thái. Ý tôi là, bạn có nghĩa vụ phải đóng góp lại và làm gương theo một cách nhất định, và nền văn minh có những áp lực xã hội buộc người ta thực hiện các nghĩa vụ đó. Và tôi cho rằng hệ thống lương thưởng của Berkshire Hathaway, xét đến những gì những người ở vị trí cao nhất đã có sẵn [...] sẽ tốt hơn nếu chúng ta thấy nhiều hơn một chút cách làm đó. Tôi nghĩ Warren và tôi làm cũng ổn.
 
 ---
 
 ## Part 5: Hypocrisy, the FASB fight, and changing pi to three ([11:10](https://www.youtube.com/watch?v=cfEFB_zeIsM&t=670))
 
+## Phần 5: Sự đạo đức giả, cuộc chiến với FASB, và đổi số pi thành ba
+
 **Warren Buffett:** *[speaker uncertain]* A few years ago, I think I [...] An added problem is the sort of [...] in terms of the accounting particularly, the sort of hypocrisy that it pushes people into, and then which becomes accepted and sort of a norm, particularly when leaders do it.
+
+**Warren Buffett:** *[speaker uncertain]* Vài năm trước, tôi nghĩ tôi [...] Một vấn đề nữa là kiểu [...] đặc biệt là về mặt kế toán, kiểu đạo đức giả mà nó đẩy người ta vào, rồi sau đó được chấp nhận và gần như trở thành một chuẩn mực, nhất là khi những người lãnh đạo làm như vậy.
 
 And you know, you had a situation a few years back when there's no question that any manager would say that stock options are a form of compensation. They would say that compensation is a form of expense, and they would say that expense belongs in the income account. But they didn't want to have stock options counted, because they felt that it might restrict their use. So when the federal [...] the FASB, Financial Accounting Standards Board, came up with a proposal to actually have reality reflected, in mass, corporate chieftains descended on Washington to pressure legislators to have Congress start enacting accounting standards. Which, as I mentioned one time, in Indiana in the 1890s there was a legislator that introduced a bill to have the value of pi changed to an even three, because he thought 3.14159 was too tough for the school children and it would ease computational problems.
 
+Và quý vị biết đấy, vài năm trước đã có một tình huống mà chắc chắn bất kỳ nhà quản lý nào cũng sẽ nói rằng quyền chọn cổ phiếu là một hình thức lương thưởng. Họ sẽ nói rằng lương thưởng là một loại chi phí, và họ sẽ nói rằng chi phí thì phải nằm trong báo cáo kết quả kinh doanh. Nhưng họ lại không muốn quyền chọn cổ phiếu bị tính vào, vì họ cảm thấy điều đó có thể hạn chế việc sử dụng chúng. Vì vậy, khi liên bang [...] FASB, Hội đồng Chuẩn mực Kế toán Tài chính, đưa ra đề xuất để thực tế được phản ánh đúng, thì các thủ lĩnh doanh nghiệp đã kéo nhau ồ ạt đến Washington để gây sức ép buộc các nhà lập pháp cho Quốc hội bắt đầu tự ban hành chuẩn mực kế toán. Chuyện này, như tôi từng kể một lần, giống như ở Indiana vào thập niên 1890 có một nhà lập pháp đưa ra dự luật đổi giá trị số pi thành đúng bằng ba, vì ông ta nghĩ 3,14159 quá khó với học sinh và làm như vậy sẽ giúp việc tính toán dễ dàng hơn.
+
 Well, that sort of behavior by corporate chieftains, when they are in there, you know, arguing that black is white in order to feather their own nests and maybe create [a] little higher stock prices, I think that it means that they forfeit to some degree their right to be taken seriously when they claim they're operating for the good of the republic and march on Washington in other regards. And I just think that when the organization recognizes its hypocrisy and so on, I think there's a degradation that can set in through an organization whose leaders are also leaders in hypocrisy. Like I say, we have no strong feelings on this subject, but Charlie, do you have any more?
+
+Kiểu hành xử như vậy của các thủ lĩnh doanh nghiệp, khi họ ở đó, quý vị biết đấy, cãi rằng đen là trắng để vun vén cho bản thân và có lẽ để đẩy giá cổ phiếu lên cao hơn [một] chút, tôi nghĩ điều đó có nghĩa là ở một mức độ nào đó họ đã đánh mất quyền được người khác coi trọng khi họ tuyên bố mình đang hành động vì lợi ích của đất nước và kéo nhau đến Washington vì những chuyện khác. Và tôi nghĩ khi tổ chức nhận ra sự đạo đức giả của chính mình và những thứ như thế, thì sự suy đồi có thể lan ra khắp một tổ chức mà những người lãnh đạo cũng là những người dẫn đầu về đạo đức giả. Như tôi đã nói, chúng tôi chẳng có cảm xúc mạnh mẽ gì về chủ đề này cả, nhưng Charlie, anh còn gì nữa không?
 
 ---
 
 ## Part 6: Commodore Vanderbilt took no salary ([13:43](https://www.youtube.com/watch?v=cfEFB_zeIsM&t=823))
 
+## Phần 6: Commodore Vanderbilt không nhận lương
+
 **Charlie Munger:** It's rather interesting though, there's an earlier example. Commodore Vanderbilt took no salary from his railroads. After he only controlled the railroads, they paid all the dividends that he needed, and he got the fun of running the whole railroad, and he thought it was beneath Commodore Vanderbilt to take a salary. We've never quite reached the Vanderbilt standard, but [...]
+
+**Charlie Munger:** Dù sao thì cũng khá thú vị, có một ví dụ từ trước đó. Commodore Vanderbilt không nhận lương từ các công ty đường sắt của mình. Sau khi ông ấy nắm quyền kiểm soát các tuyến đường sắt, chúng trả toàn bộ số cổ tức mà ông ấy cần, và ông ấy có được niềm vui điều hành cả tuyến đường sắt, và ông ấy cho rằng nhận lương là điều không xứng với tầm vóc của Commodore Vanderbilt. Chúng tôi chưa bao giờ đạt được hẳn chuẩn mực Vanderbilt, nhưng [...]
 
 **Warren Buffett:** We don't have any dividends, Charlie.
 
+**Warren Buffett:** Chúng ta đâu có cổ tức, Charlie.
+
 **Charlie Munger:** Well, maybe that's the reason.
 
+**Charlie Munger:** À, có lẽ đó là lý do.
+
 **Warren Buffett:** Well, with that we'll take a break. We've got food out in the other room, including See's candy for those who haven't tried it. We've almost finished this box up here. And we'll reconvene at 12:30. Thanks.
+
+**Warren Buffett:** Vậy thì chúng ta sẽ nghỉ giải lao. Chúng tôi đã chuẩn bị đồ ăn ở phòng bên, có cả kẹo See's cho những ai chưa nếm thử. Chúng tôi cũng sắp ăn hết hộp kẹo trên này rồi. Chúng ta sẽ họp lại lúc 12:30. Cảm ơn quý vị.
